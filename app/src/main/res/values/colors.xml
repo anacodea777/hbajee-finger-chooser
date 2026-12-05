@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Taken from the HBAJEE logo: lilac to deep indigo on black, white outline. -->
+    <color name="brand_black">#000000</color>
+    <color name="brand_lilac">#E6A8FF</color>
+    <color name="brand_violet">#9B3DF0</color>
+    <color name="brand_purple">#6A12D9</color>
+    <color name="brand_indigo">#3D00A8</color>
+    <color name="surface">#140A22</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B8A8CC</color>
+    <color name="ic_launcher_background">#07020F</color>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_word">ফিঙ্গার চুজার</string>
+
+    <string name="mode_single">১ জন বিজয়ী</string>
+    <string name="mode_teams">দল</string>
+    <string name="teams_2">২টি দল</string>
+    <string name="teams_3">৩টি দল</string>
+
+    <string name="hint">সবাই স্ক্রিনে একটি করে আঙুল রাখুন</string>
+    <string name="need_more">কমপক্ষে %1$dটি আঙুল দরকার</string>
+    <string name="hold_still">স্থির রাখুন…</string>
+    <string name="winner">বিজয়ী!</string>
+    <string name="teams_ready">দল তৈরি!</string>
+    <string name="play_again">আবার খেলতে সব আঙুল তুলে নিন</string>
+
+    <string name="language">ভাষা</string>
+</resources>

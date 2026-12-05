@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Three touch circles; the chosen one is big, lit with the HBAJEE gradient. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillAlpha="0.5"
+        android:fillColor="#9B3DF0"
+        android:pathData="M26,38a6,6 0,1 0,12 0a6,6 0,1 0,-12 0z"
+        android:strokeAlpha="0.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5" />
+    <path
+        android:fillAlpha="0.5"
+        android:fillColor="#6A12D9"
+        android:pathData="M73,40a5,5 0,1 0,10 0a5,5 0,1 0,-10 0z"
+        android:strokeAlpha="0.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5" />
+    <path
+        android:fillAlpha="0.5"
+        android:fillColor="#E6A8FF"
+        android:pathData="M29.5,74a4.5,4.5 0,1 0,9 0a4.5,4.5 0,1 0,-9 0z"
+        android:strokeAlpha="0.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5" />
+
+    <!-- Ripple around the winner. -->
+    <path
+        android:pathData="M32,58a24,24 0,1 0,48 0a24,24 0,1 0,-48 0z"
+        android:strokeAlpha="0.55"
+        android:strokeColor="#C77DFF"
+        android:strokeWidth="2" />
+
+    <path
+        android:pathData="M39,58a17,17 0,1 0,34 0a17,17 0,1 0,-34 0z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endColor="#3D00A8"
+                android:endX="70"
+                android:endY="72"
+                android:startColor="#E6A8FF"
+                android:startX="42"
+                android:startY="44"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+</vector>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HbajeeChooser" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/brand_violet</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">@color/brand_lilac</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:colorBackground">@color/brand_black</item>
+        <item name="android:windowBackground">@color/brand_black</item>
+        <item name="android:statusBarColor">@color/brand_black</item>
+        <item name="android:navigationBarColor">@color/brand_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="actionOverflowButtonStyle">@style/Widget.HbajeeChooser.Overflow</item>
+    </style>
+
+    <style name="Widget.HbajeeChooser.Overflow" parent="Widget.AppCompat.ActionButton.Overflow">
+        <item name="android:tint">#FFFFFF</item>
+    </style>
+
+    <style name="Widget.HbajeeChooser.Toggle" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_height">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingHorizontal">14dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/toggle_text</item>
+        <item name="backgroundTint">@color/toggle_bg</item>
+        <item name="strokeColor">@color/brand_violet</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+</resources>

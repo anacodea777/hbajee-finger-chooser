@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">HBAJEE Finger Chooser</string>
+    <string name="title_word">Finger Chooser</string>
+
+    <string name="mode_single">1 winner</string>
+    <string name="mode_teams">Teams</string>
+    <string name="teams_2">2 teams</string>
+    <string name="teams_3">3 teams</string>
+
+    <string name="hint">Everyone, put one finger on the screen</string>
+    <string name="need_more">At least %1$d fingers</string>
+    <string name="hold_still">Hold still…</string>
+    <string name="winner">Winner!</string>
+    <string name="teams_ready">Teams are set!</string>
+    <string name="play_again">Lift all fingers to play again</string>
+
+    <string name="language">Language</string>
+    <!-- Language names are shown in their own language on purpose. -->
+    <string name="lang_english" translatable="false">English</string>
+    <string name="lang_bengali" translatable="false">বাংলা</string>
+</resources>
